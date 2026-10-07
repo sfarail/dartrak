@@ -1,15 +1,15 @@
-<!-- TEMPLATE — have a lawyer review before publishing. Fill in the [TO COMPLETE] fields. The French version (terms-of-service.fr.md) is canonical. -->
+<!-- Version of 2026-10-08, published on pixware.app; lawyer review still to do (L-01 of docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). The French version is canonical. REVIEW POINTS: (1) digital-content sales terms (§13): pre-contract information, express waiver of the right of withdrawal (the Dartrak Pro screen collects it before payment: box unticked by default, button inactive, nothing recorded; the buyer only gets the Google Play receipt: confirmation of the contract on a durable medium, L221-13, to examine), refunds through Google Play, conformity guarantee, consumer mediator to appoint (§18 says the name will be given before sales open); (2) meaning of "lifetime" (the app's availability, §13.3); (3) licence notices (§11): the "Credits & licences" screen lists the JavaScript libraries and their licences, but ships neither the full licence texts (MIT, BSD, Apache-2.0, OFL), nor the NOTICE files of the Apache-2.0 components, nor the list of native Android dependencies (Maven: LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…); (4) camera model licence: Ultralytics AGPL-3.0 lineage and DeepDarts licence to confirm (src/assets/models/ATTRIBUTION.md), risk accepted by the PO on 2026-09-30 pending an opinion. -->
 
-# Terms of Service & End-User License Agreement (EULA) — Dartrak
+# Terms of Use, Licence and Terms of Sale — Dartrak
 
-**Last updated: 16 September 2026**
+**Last updated: 8 October 2026**
 
-These Terms of Service ("Terms") govern your use of the Dartrak mobile application ("the
-app", "Dartrak"). By downloading, installing, or using the app, you agree to these Terms. If
-you do not agree, do not use the app.
+These terms ("Terms") govern your use of the Dartrak mobile application ("the app",
+"Dartrak") and the purchase of Dartrak Pro. By downloading, installing or using the app,
+you accept these Terms. If you do not accept them, do not use the app.
 
-These Terms incorporate our **Privacy Policy** (https://pixware.app/dartrak/privacy-policy.en.html), which forms an
-integral part of them.
+These Terms come with our **Privacy Policy**
+(https://pixware.app/dartrak/privacy-policy.en.html), which forms an integral part of them.
 
 ---
 
@@ -17,155 +17,212 @@ integral part of them.
 
 The app is published by:
 
-- **Pixware Studio**, trade name of the publisher (sole proprietorship, France)
-- Full identity, registration and address: see the [legal notice](https://pixware.app/legal/mentions-legales.html) on pixware.app
+- **Pixware Studio**, the publisher's trade name (sole proprietorship, France)
+- Full identity, registration and address: see the
+  [legal notice](https://pixware.app/legal/mentions-legales.html) on pixware.app (in French)
 - Email: support@pixware.app
 
-(hereinafter "we", "us", "our").
+(hereinafter "we", "our", "us").
 
 ## 2. Acceptance and capacity
 
-- By using the app, you confirm that you have the legal capacity to enter into this
+- By using the app, you declare that you have the legal capacity to enter into this
   agreement.
 - The app is intended for a general audience (content rating PEGI 3 / "Everyone"). If you
-  are a minor, you must use it under the responsibility of a parent or guardian.
-- The optional account and cloud sync features (section 6) require you to be at least the
-  age of digital consent in your country (15 in France), or to have parental consent.
+  are a minor, you must use it under the responsibility of a parent or guardian, in
+  particular for any purchase.
+- The account and cloud-sync features (section 6) require you to be at least 15 (the age of
+  digital consent in France) or the equivalent age in your country, or the consent of a
+  holder of parental authority.
 
-## 3. Licence grant
+## 3. Licence to use
 
 Subject to your compliance with these Terms, we grant you a **personal, non-exclusive,
-non-transferable, non-sublicensable, revocable** licence to install and use the app on
-devices you own or control, for personal, non-commercial purposes. This licence transfers no
-ownership rights in the app to you.
+non-transferable, non-sublicensable and revocable** licence to install and use the app on
+devices you own or control, for personal, non-commercial purposes. This licence does not
+transfer any ownership right in the app to you.
 
 ## 4. Restrictions
 
 You agree not to, and not to allow any third party to:
 
-- copy, modify, translate, adapt, or create derivative works of the app, except as
-  permitted by mandatory law;
-- reverse engineer, decompile, or disassemble the app, except as expressly permitted by
-  law;
-- distribute, rent, lease, lend, resell, or commercially exploit the app;
-- circumvent, disable, or interfere with security features or any paid features;
-- use the app for any unlawful purpose or in breach of these Terms.
+- copy, modify, translate, adapt or create derivative works of the app, except to the
+  extent permitted by mandatory law;
+- reverse engineer, decompile or disassemble the app, except to the extent expressly
+  permitted by law;
+- distribute, rent, lend, resell or commercially exploit the app;
+- circumvent, disable or compromise the security measures or the paid features;
+- use the app for unlawful purposes or contrary to these Terms.
 
-## 5. Local operation and no account
+## 5. Local operation, no account needed
 
-- By default, Dartrak works **100% offline**, with no account. Your game data is stored
-  locally on your device.
-- No connection or registration is required to use the core of the app.
+- Dartrak works **offline by default**, without creating an account. Your game data is
+  stored locally on your device.
+- No sign-in or registration is required to use the app's free core.
 
 ## 6. Account and cloud sync (optional)
 
-- You may optionally sign in (e.g. with Google) to back up your games and use social
-  features (friends). This layer stays **inert until you sign in**.
-- You are responsible for keeping your credentials confidential and for activity carried out
-  through your account.
-- Related data processing is described in the Privacy Policy.
+- You can sign in with Google to use friends and, with Dartrak Pro, the sync of your games.
+  This layer stays **inert until you sign in**.
+- You are responsible for keeping your credentials confidential and for the activity
+  carried out through your account. Only record a guest's name with their consent: it is
+  part of the synced games.
+- You can delete your account at any time in the app (Settings → Account & sync) or from
+  https://pixware.app/dartrak/delete-account.en.html.
+- The processing of the related data is described in the Privacy Policy.
 
 ## 7. Your data and backups
 
-- Your local data belongs to you and remains under your control. The app provides
-  export / import for your backups.
+- Your local data belongs to you and stays under your control. The app offers an export /
+  import feature for your backups.
 - **You are responsible for backing up your data.** To the extent permitted by law, we are
-  not liable for loss of local data resulting from uninstalling the app, or from loss or
-  failure of your device.
+  not liable for the loss of local data resulting from uninstalling the app, or from the
+  loss or failure of your device.
+- Android may also back up the app's database automatically to your Google account,
+  depending on your phone's settings (see the Privacy Policy, §7). Google manages that
+  backup and it is **not guaranteed**: export your data if it matters to you.
 
 ## 8. Score accuracy and game rules
 
-- Dartrak is an **assistance** tool for scoring and training. Manual, voice, and (in the
-  future) camera input may contain errors.
-- **You are responsible for verifying score accuracy.** Dartrak must not be used as an
-  official referee for competition.
-- Dartrak applies rules published by governing bodies (PDC / WDF) for informational
-  purposes. **Dartrak is not affiliated with, endorsed by, or sponsored by the PDC, the WDF,
-  or any other darts organisation.** Trademarks mentioned belong to their respective owners.
+- Dartrak is a scoring and training **aid**. Voice entry and camera scoring are **features
+  in test**: they can be wrong or miss a dart. **It is up to you to check every visit.**
+  Dartrak cannot serve as an official referee for a competition.
+- Dartrak applies the rules published by governing bodies (PDC / WDF) for information.
+  **Dartrak is not affiliated with, endorsed or sponsored by the PDC, the WDF or any other
+  darts organisation.** The trademarks mentioned belong to their respective owners.
 
 ## 9. Physical safety
 
-Darts are sharp objects. You use the app as part of a physical activity: play responsibly, in
-a suitable and safe environment. To the extent permitted by law, we disclaim any liability
-for injury, property damage, or harm resulting from playing darts or from using your device
-while playing.
+Darts are sharp objects. You use the app as part of a physical activity: play responsibly,
+in a suitable and safe environment, and keep your phone out of the darts' path. To the
+extent permitted by law, we accept no liability for injury, property damage or harm
+resulting from playing darts or from using your device during play.
 
 ## 10. Intellectual property
 
-The app, its code, design, text, graphics, sounds, and detection model(s) are protected by
-intellectual property law and are owned by us or used under licence. No rights are granted to
-you beyond the licence in section 3.
+The app, its code, design, texts, graphics and sounds are protected by intellectual
+property law and belong to us or are used under licence. No right is granted to you beyond
+the licence to use in section 3.
 
 ## 11. Third-party and open-source components
 
-The app includes third-party and open-source components governed by their own licences. The
-upcoming camera scoring feature relies on a model trained on dataset(s) under a **CC-BY**
-(attribution) licence, credited within the app ("Licences" screen) and/or its documentation.
+The app includes third-party and open-source components, governed by their own licences.
+Camera scoring relies on a detection model trained, among others, on the **DeepDarts**
+dataset (McNally et al., 2021, Creative Commons Attribution 4.0 licence). The attributions
+are shown in the app (**Settings → About → Credits & licences**).
 
 ## 12. Third-party services and distribution platforms
 
-- The app is distributed via platforms (in particular **Google Play**), whose terms apply in
-  addition to these.
-- Some optional features rely on third-party services: Google sign-in, cloud hosting
-  (Supabase), and your operating system's speech recognition. Use of these services is
+- The app is distributed through **Google Play**, whose terms apply in addition to these
+  Terms, in particular for payment and refunds.
+- Some features rely on third-party services: Google sign-in, cloud hosting (Supabase),
+  purchase management (RevenueCat), your system's speech recognition. Their use is
   governed by their own terms and privacy policies. We are not responsible for third-party
   services.
 
-## 13. Paid features (upcoming)
+## 13. Terms of sale — Dartrak Pro
 
-- **Dartrak's game core is and will remain free.**
-- We reserve the right to introduce optional paid features in the future (for example camera
-  scoring and an "advanced" layer), via one-time purchase and/or subscription.
-- Any purchase will be processed by the platform's billing system (Google Play / App Store)
-  and subject to dedicated **terms of sale** presented at the time of purchase. These Terms
-  will be updated accordingly.
+### 13.1 Subject
 
-## 14. Availability, updates, and changes
+**Dartrak Pro** is **digital content** sold in the app as a **one-time purchase** (no
+subscription). It unlocks the features described on the Dartrak Pro screen at the time of
+purchase, including the features in test (camera scoring, voice entry), cloud sync of your
+games, advanced statistics, replay, friends' statistics and the game-mode pack. **Dartrak's
+game core is and will remain free** and does not depend on this purchase.
 
-We may change, update, suspend, or discontinue all or part of the app. We strive for correct
-operation but do not warrant uninterrupted or error-free availability.
+### 13.2 Price and payment
+
+- The price is shown **including all taxes** in the app and on Google Play at the time of
+  purchase, in your country's currency.
+- Payment is processed exclusively by **Google Play**. The sales contract is formed when
+  Google Play confirms your payment.
+
+### 13.3 Delivery and duration
+
+- Dartrak Pro is delivered **immediately** once the payment is confirmed.
+- The purchase is tied to your **Google Play account**: you can **restore** it on another
+  Android device signed in to the same account ("Restore" button on the Dartrak Pro
+  screen).
+- "**Lifetime**" means the whole period during which the app and its updates are
+  available.
+- The features in test may change, be improved or replaced; they are presented as such
+  before the purchase.
+
+### 13.4 Right of withdrawal
+
+- Under French law, a consumer normally has **14 days** to withdraw from a purchase
+  (article L221-18 of the French Consumer Code).
+- This right **cannot be exercised** for digital content not supplied on a tangible medium
+  whose performance has begun **with your prior express consent** and your **express
+  waiver** of your right of withdrawal (article L221-28, 13°).
+- **Before any payment**, the Dartrak Pro screen asks you to tick a box, unticked by
+  default: "I ask for Dartrak Pro to be provided immediately, and I acknowledge that I
+  thereby waive my 14-day right of withdrawal." The purchase button stays inactive until the
+  box is ticked. Dartrak Pro being provided as soon as the payment is confirmed, you no
+  longer have a right of withdrawal for that purchase.
+- Google Play sends you the confirmation of your order. It does not replace the legal
+  conformity guarantee (§13.6) or the refunds described in §13.5.
+
+### 13.5 Refunds
+
+- Refunds are handled under **Google Play's rules**: you can request one from your Google
+  Play account (https://support.google.com/googleplay).
+- You can also write to support@pixware.app: we review every request, in particular when a
+  technical problem prevents you from using Dartrak Pro.
+
+### 13.6 Legal guarantees
+
+You benefit from the **legal conformity guarantee** for digital content (articles
+L224-25-12 et seq. of the French Consumer Code). Features presented as "in test" are
+assessed in light of that presentation.
+
+## 14. Availability, updates and changes
+
+We may change, update, suspend or discontinue all or part of the app. We strive to keep it
+working properly but do not guarantee uninterrupted or error-free availability.
 
 ## 15. Warranties
 
 To the extent permitted by law, the app is provided "**as is**" and "as available", without
-warranty of any kind (including fitness for a particular purpose or freedom from errors).
-**Nothing in these Terms excludes or limits your mandatory consumer rights** (including the
-legal guarantee of conformity), which remain fully applicable.
+warranty of any kind (including fitness for a particular purpose or absence of errors).
+**Nothing in these Terms excludes or limits your mandatory rights as a consumer**
+(including the legal conformity guarantee), which remain fully applicable.
 
 ## 16. Limitation of liability
 
-To the extent permitted by law, we are not liable for indirect, incidental, or consequential
-damages, or for loss of data or profits. Nothing in these Terms limits our liability for
-fraud, gross negligence, personal injury, or in any other case where the law prohibits such
-limitation.
+To the extent permitted by law, we are not liable for indirect, incidental or
+consequential damages, nor for loss of data or profits. Nothing in these Terms limits our
+liability for fraud, gross negligence, personal injury, or in any other case where the law
+forbids it.
 
 ## 17. Termination
 
-The licence terminates automatically if you breach your obligations under these Terms. You
-may stop using and uninstall the app at any time. Sections intended to survive (intellectual
-property, warranties, liability, governing law) remain in effect after the licence ends.
+The licence ends automatically if you breach your obligations under these Terms. You may
+stop using the app, uninstall it and delete your account at any time. The sections meant
+to survive (intellectual property, warranties, liability, governing law) remain in force
+after the licence ends.
 
-## 18. Governing law, disputes, and mediation
+## 18. Governing law, disputes and mediation
 
 - These Terms are governed by **French law**, without prejudice to the mandatory consumer
   protection provisions of your country of habitual residence in the European Union.
 - In the event of a dispute, please contact us first to seek an amicable solution.
-- Once the app offers purchases, you will be able, under French law, to use a **consumer
-  mediator** free of charge; their details will be listed here and in the terms of sale.
-- European online dispute resolution platform: https://ec.europa.eu/consumers/odr.
+- Under the French Consumer Code, you may use a **consumer mediator** free of charge
+  to settle a dispute with us amicably. The mediator's name and contact details will be
+  given on this page before sales of Dartrak Pro open.
 
 ## 19. Changes to these Terms
 
-We may update these Terms to reflect changes in the app or the law. Material changes will be
-indicated by updating the date above. Continued use after a change takes effect constitutes
-acceptance.
+We may change these Terms to reflect changes in the app or in the regulations. Material
+changes will be flagged by the date above. The terms of sale applicable to a purchase are
+those in force on the date of that purchase.
 
 ## 20. Miscellaneous
 
-- If any provision is held invalid, the remaining provisions stay in effect.
-- These Terms, together with the Privacy Policy (and any terms of sale, where applicable),
-  constitute the entire agreement between you and us regarding the app.
-- Failure to exercise a right is not a waiver of that right.
+- If a provision is held invalid, the others remain applicable.
+- These Terms, together with the Privacy Policy, form the entire agreement between you and
+  us regarding the app and Dartrak Pro.
+- Failure to exercise a right does not constitute a waiver of that right.
 
 ## 21. Contact
 

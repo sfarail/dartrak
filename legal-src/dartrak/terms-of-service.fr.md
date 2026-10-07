@@ -1,13 +1,13 @@
-<!-- MODÈLE à faire relire par un juriste avant publication. Remplir les champs [À COMPLÉTER]. Version FR = canonique ; voir terms-of-service.en.md pour l'anglais. -->
+<!-- Version du 08/10/2026, publiée sur pixware.app ; relecture par un juriste toujours à faire (L-01 de docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). Version FR = canonique ; voir terms-of-service.en.md pour l'anglais. POINTS DE RELECTURE : (1) conditions de vente du contenu numérique (§13) : information précontractuelle, renonciation expresse au droit de rétractation (l'écran Dartrak Pro la recueille avant le paiement : case décochée par défaut, bouton inactif, rien d'enregistré ; seul le reçu de Google Play est adressé à l'acheteur : confirmation du contrat sur support durable, L221-13, à examiner), remboursements via Google Play, garantie de conformité, médiateur de la consommation à désigner (le §18 annonce que son nom sera indiqué avant l'ouverture des ventes) ; (2) sens de « à vie » (durée de disponibilité de l'application, §13.3) ; (3) mentions de licences (§11) : l'écran « Crédits & licences » liste les bibliothèques JavaScript et leurs licences, mais n'embarque ni les textes complets des licences (MIT, BSD, Apache-2.0, OFL), ni les fichiers NOTICE des composants Apache-2.0, ni la liste des dépendances natives Android (Maven : LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…) ; (4) licence du modèle caméra : lignée AGPL-3.0 d'Ultralytics et licence DeepDarts à confirmer (src/assets/models/ATTRIBUTION.md), risque assumé par le PO le 30/09/2026 en attendant un avis. -->
 
-# Conditions d'utilisation & licence (CGU / EULA) — Dartrak
+# Conditions d'utilisation, licence et conditions de vente — Dartrak
 
-**Dernière mise à jour : 16 septembre 2026**
+**Dernière mise à jour : 8 octobre 2026**
 
-Les présentes conditions d'utilisation (« Conditions ») régissent votre utilisation de
-l'application mobile Dartrak (« l'application », « Dartrak »). En téléchargeant, installant
-ou utilisant l'application, vous acceptez ces Conditions. Si vous ne les acceptez pas,
-n'utilisez pas l'application.
+Les présentes conditions (« Conditions ») régissent votre utilisation de l'application
+mobile Dartrak (« l'application », « Dartrak ») et l'achat de Dartrak Pro. En téléchargeant,
+installant ou utilisant l'application, vous acceptez ces Conditions. Si vous ne les acceptez
+pas, n'utilisez pas l'application.
 
 Ces Conditions s'accompagnent de notre **Politique de confidentialité**
 (https://pixware.app/dartrak/privacy-policy.fr.html), qui en fait partie intégrante.
@@ -19,7 +19,8 @@ Ces Conditions s'accompagnent de notre **Politique de confidentialité**
 L'application est éditée par :
 
 - **Pixware Studio**, nom commercial de l'éditeur (entreprise individuelle, France)
-- Identité complète, immatriculation et adresse : voir les [mentions légales](https://pixware.app/legal/mentions-legales.html) du site pixware.app
+- Identité complète, immatriculation et adresse : voir les
+  [mentions légales](https://pixware.app/legal/mentions-legales.html) du site pixware.app
 - Courriel : support@pixware.app
 
 (ci-après « nous », « notre »).
@@ -30,11 +31,10 @@ L'application est éditée par :
   présent contrat.
 - L'application est destinée à un large public (classification de contenu PEGI 3 /
   « Everyone »). Si vous êtes mineur, vous devez l'utiliser sous la responsabilité d'un
-  parent ou tuteur.
-- Les fonctionnalités optionnelles de compte et de synchronisation cloud (section 6)
-  requièrent que vous ayez au moins 15 ans (âge du consentement numérique en France) ou
-  l'âge équivalent dans votre pays, ou le consentement d'un titulaire de l'autorité
-  parentale.
+  parent ou tuteur, en particulier pour tout achat.
+- Les fonctionnalités de compte et de synchronisation cloud (section 6) requièrent que vous
+  ayez au moins 15 ans (âge du consentement numérique en France) ou l'âge équivalent dans
+  votre pays, ou le consentement d'un titulaire de l'autorité parentale.
 
 ## 3. Licence d'utilisation
 
@@ -53,23 +53,27 @@ Vous vous engagez à ne pas, et à ne pas permettre à un tiers de :
 - effectuer de l'ingénierie inverse, décompiler ou désassembler l'application, sauf dans la
   mesure expressément autorisée par la loi ;
 - distribuer, louer, prêter, revendre ou exploiter commercialement l'application ;
-- contourner, désactiver ou compromettre les mesures de sécurité ou d'éventuelles
-  fonctionnalités payantes ;
+- contourner, désactiver ou compromettre les mesures de sécurité ou les fonctionnalités
+  payantes ;
 - utiliser l'application à des fins illégales ou contraires aux présentes Conditions.
 
 ## 5. Fonctionnement local et absence de compte
 
-- Dartrak fonctionne **par défaut à 100 % hors ligne**, sans création de compte. Vos
-  données de jeu sont stockées localement sur votre appareil.
-- Aucune connexion ni inscription n'est requise pour utiliser le cœur de l'application.
+- Dartrak fonctionne **par défaut hors ligne**, sans création de compte. Vos données de jeu
+  sont stockées localement sur votre appareil.
+- Aucune connexion ni inscription n'est requise pour utiliser le cœur gratuit de
+  l'application.
 
 ## 6. Compte et synchronisation cloud (optionnel)
 
-- Vous pouvez, en option, vous connecter (par ex. via Google) pour sauvegarder vos parties
-  et utiliser les fonctionnalités sociales (amis). Cette couche reste **inerte tant que
-  vous ne vous connectez pas**.
+- Vous pouvez vous connecter avec Google pour utiliser les amis et, avec Dartrak Pro, la
+  synchronisation de vos parties. Cette couche reste **inerte tant que vous ne vous
+  connectez pas**.
 - Vous êtes responsable de la confidentialité de vos identifiants et de l'activité réalisée
-  via votre compte.
+  via votre compte. N'enregistrez le nom d'un invité qu'avec son accord : il fait partie des
+  parties synchronisées.
+- Vous pouvez supprimer votre compte à tout moment dans l'application (Paramètres → Compte &
+  synchronisation) ou depuis https://pixware.app/dartrak/delete-account.fr.html.
 - Le traitement des données associées est décrit dans la Politique de confidentialité.
 
 ## 7. Vos données et sauvegardes
@@ -79,12 +83,16 @@ Vous vous engagez à ne pas, et à ne pas permettre à un tiers de :
 - **Vous êtes responsable de sauvegarder vos données.** Dans les limites permises par la
   loi, nous ne sommes pas responsables de la perte de données locales résultant de la
   désinstallation, de la perte ou de la défaillance de votre appareil.
+- Android peut aussi sauvegarder automatiquement la base de l'application dans votre compte
+  Google, selon les réglages de votre téléphone (voir la Politique de confidentialité, §7).
+  Cette sauvegarde est gérée par Google et **n'est pas garantie** : exportez vos données si
+  elles comptent pour vous.
 
 ## 8. Exactitude des scores et règles du jeu
 
-- Dartrak est un outil d'**assistance** au comptage et à l'entraînement. La saisie
-  manuelle, vocale et (à terme) par caméra peut comporter des erreurs.
-- **Il vous appartient de vérifier l'exactitude des scores.** Dartrak ne saurait servir
+- Dartrak est un outil d'**assistance** au comptage et à l'entraînement. La saisie vocale et
+  le score par caméra sont des **fonctions en test** : ils peuvent se tromper ou manquer une
+  fléchette. **Il vous appartient de vérifier chaque volée.** Dartrak ne saurait servir
   d'arbitre officiel pour une compétition.
 - Dartrak applique les règles publiées par les instances (PDC / WDF) à titre informatif.
   **Dartrak n'est ni affilié, ni approuvé, ni sponsorisé par la PDC, la WDF ou toute autre
@@ -94,43 +102,90 @@ Vous vous engagez à ne pas, et à ne pas permettre à un tiers de :
 ## 9. Sécurité physique
 
 Les fléchettes sont des objets pointus. Vous utilisez l'application dans le cadre d'une
-activité physique : jouez de manière responsable, dans un environnement adapté et sécurisé.
-Dans les limites permises par la loi, nous déclinons toute responsabilité en cas de
-blessure, de dommage matériel ou de préjudice résultant de la pratique des fléchettes ou de
-l'utilisation de votre appareil pendant le jeu.
+activité physique : jouez de manière responsable, dans un environnement adapté et sécurisé,
+et placez votre téléphone hors de la trajectoire des fléchettes. Dans les limites permises
+par la loi, nous déclinons toute responsabilité en cas de blessure, de dommage matériel ou
+de préjudice résultant de la pratique des fléchettes ou de l'utilisation de votre appareil
+pendant le jeu.
 
 ## 10. Propriété intellectuelle
 
-L'application, son code, son design, ses textes, ses éléments graphiques, ses sons et son
-ou ses modèles de détection sont protégés par le droit de la propriété intellectuelle et
-nous appartiennent ou sont utilisés sous licence. Aucun droit ne vous est cédé en dehors de
-la licence d'utilisation prévue à la section 3.
+L'application, son code, son design, ses textes, ses éléments graphiques et ses sons sont
+protégés par le droit de la propriété intellectuelle et nous appartiennent ou sont utilisés
+sous licence. Aucun droit ne vous est cédé en dehors de la licence d'utilisation prévue à la
+section 3.
 
 ## 11. Composants tiers et open source
 
 L'application intègre des composants tiers et open source, régis par leurs propres licences.
-La fonctionnalité de score par caméra (à venir) repose sur un modèle entraîné à partir de
-jeux de données sous licence **CC-BY** (attribution), dont la mention figure dans
-l'application (écran « Licences ») et/ou dans sa documentation.
+Le score par caméra repose sur un modèle de détection entraîné notamment à partir du jeu de
+données **DeepDarts** (McNally et al., 2021, licence Creative Commons Attribution 4.0). Les
+attributions figurent dans l'application (**Paramètres → À propos → Crédits & licences**).
 
 ## 12. Services tiers et plateformes de distribution
 
-- L'application est distribuée via des plateformes (notamment **Google Play**), dont les
-  conditions s'appliquent en complément des présentes.
-- Certaines fonctionnalités optionnelles reposent sur des services tiers : connexion
-  Google, hébergement cloud (Supabase), reconnaissance vocale de votre système
-  d'exploitation. L'usage de ces services est régi par leurs propres conditions et
-  politiques de confidentialité. Nous ne sommes pas responsables des services tiers.
+- L'application est distribuée via **Google Play**, dont les conditions s'appliquent en
+  complément des présentes, notamment pour le paiement et les remboursements.
+- Certaines fonctionnalités reposent sur des services tiers : connexion Google, hébergement
+  cloud (Supabase), gestion des achats (RevenueCat), reconnaissance vocale de votre
+  système. Leur usage est régi par leurs propres conditions et politiques de
+  confidentialité. Nous ne sommes pas responsables des services tiers.
 
-## 13. Fonctionnalités payantes (à venir)
+## 13. Conditions de vente — Dartrak Pro
 
-- Le **cœur de jeu de Dartrak est et restera gratuit**.
-- Nous nous réservons le droit d'introduire à l'avenir des fonctionnalités optionnelles
-  payantes (par exemple le score par caméra et une couche « avancée »), via achat unique
-  et/ou abonnement.
-- Tout achat sera traité par le système de facturation de la plateforme (Google Play /
-  App Store) et soumis à des **conditions générales de vente** dédiées, présentées au moment
-  de l'achat. Les présentes Conditions seront mises à jour en conséquence.
+### 13.1 Objet
+
+**Dartrak Pro** est un **contenu numérique** vendu dans l'application par **achat unique**
+(pas d'abonnement). Il débloque les fonctionnalités décrites sur l'écran Dartrak Pro au
+moment de l'achat, notamment les fonctions en test (score par caméra, saisie vocale), la
+synchronisation cloud des parties, les statistiques avancées, le replay, les statistiques
+d'amis et le pack de modes de jeu. **Le cœur de jeu de Dartrak est et restera gratuit** et
+ne dépend pas de cet achat.
+
+### 13.2 Prix et paiement
+
+- Le prix est affiché **toutes taxes comprises** dans l'application et sur Google Play au
+  moment de l'achat, dans la devise de votre pays.
+- Le paiement est traité exclusivement par **Google Play**. Le contrat de vente est conclu
+  lorsque Google Play confirme votre paiement.
+
+### 13.3 Fourniture et durée
+
+- Dartrak Pro est fourni **immédiatement** après la confirmation du paiement.
+- L'achat est lié à votre **compte Google Play** : vous pouvez le **restaurer** sur un autre
+  appareil Android connecté au même compte (bouton « Restaurer » de l'écran Dartrak Pro).
+- « **À vie** » s'entend de toute la durée de disponibilité de l'application et de ses mises
+  à jour.
+- Les fonctions en test peuvent évoluer, être améliorées ou remplacées ; elles sont
+  présentées comme telles avant l'achat.
+
+### 13.4 Droit de rétractation
+
+- En droit français, le consommateur dispose en principe d'un délai de **14 jours** pour se
+  rétracter (article L221-18 du Code de la consommation).
+- Ce droit **ne peut pas être exercé** pour un contenu numérique non fourni sur un support
+  matériel dont l'exécution a commencé **avec votre accord préalable exprès** et votre
+  **renonciation expresse** à votre droit de rétractation (article L221-28, 13°).
+- **Avant tout paiement**, l'écran Dartrak Pro vous demande de cocher une case, décochée par
+  défaut : « Je demande la fourniture immédiate de Dartrak Pro et je reconnais que je
+  renonce ainsi à mon droit de rétractation de 14 jours. » Le bouton d'achat reste inactif
+  tant que la case n'est pas cochée. Dartrak Pro étant fourni dès la confirmation du
+  paiement, vous ne disposez plus du droit de rétractation pour cet achat.
+- La confirmation de votre commande vous est adressée par Google Play. Elle ne remplace pas
+  la garantie légale de conformité (§13.6) ni les remboursements prévus au §13.5.
+
+### 13.5 Remboursements
+
+- Les remboursements sont traités selon les **règles de Google Play** : vous pouvez demander
+  un remboursement depuis votre compte Google Play (https://support.google.com/googleplay).
+- Vous pouvez aussi nous écrire à support@pixware.app : nous examinons chaque demande, en
+  particulier en cas de problème technique empêchant l'usage de Dartrak Pro.
+
+### 13.6 Garanties légales
+
+Vous bénéficiez de la **garantie légale de conformité** des contenus numériques (articles
+L224-25-12 et suivants du Code de la consommation). Les fonctions présentées comme « en
+test » s'apprécient au regard de cette présentation.
 
 ## 14. Disponibilité, mises à jour et évolutions
 
@@ -156,9 +211,10 @@ lourde, de dommage corporel, ou dans tout autre cas où la loi l'interdit.
 ## 17. Résiliation
 
 La licence prend fin automatiquement si vous manquez à vos obligations au titre des
-présentes. Vous pouvez à tout moment cesser d'utiliser l'application et la désinstaller. Les
-sections destinées à survivre (propriété intellectuelle, garanties, responsabilité, droit
-applicable) demeurent en vigueur après la fin de la licence.
+présentes. Vous pouvez à tout moment cesser d'utiliser l'application, la désinstaller et
+supprimer votre compte. Les sections destinées à survivre (propriété intellectuelle,
+garanties, responsabilité, droit applicable) demeurent en vigueur après la fin de la
+licence.
 
 ## 18. Droit applicable, litiges et médiation
 
@@ -167,24 +223,23 @@ applicable) demeurent en vigueur après la fin de la licence.
   habituelle dans l'Union européenne.
 - En cas de litige, vous êtes invité à nous contacter en premier lieu pour rechercher une
   solution amiable.
-- Lorsque l'application proposera des achats, vous pourrez, conformément au droit français,
-  recourir gratuitement à un **médiateur de la consommation** ; ses coordonnées seront
-  indiquées ici et dans les conditions de vente.
-- Plateforme européenne de règlement en ligne des litiges : https://ec.europa.eu/consumers/odr.
+- Conformément au Code de la consommation, vous pouvez recourir gratuitement à un
+  **médiateur de la consommation** en vue de la résolution amiable d'un litige qui vous
+  oppose à nous. Le nom et les coordonnées du médiateur seront indiqués sur cette page avant
+  l'ouverture des ventes de Dartrak Pro.
 
 ## 19. Modification des présentes Conditions
 
 Nous pouvons modifier les présentes Conditions pour refléter l'évolution de l'application ou
 de la réglementation. Les modifications importantes seront signalées par la mise à jour de la
-date ci-dessus. La poursuite de l'utilisation après l'entrée en vigueur d'une modification
-vaut acceptation.
+date ci-dessus. Les conditions de vente applicables à un achat sont celles en vigueur à la
+date de cet achat.
 
 ## 20. Dispositions diverses
 
 - Si une stipulation est jugée invalide, les autres demeurent applicables.
-- Les présentes Conditions, avec la Politique de confidentialité (et, le cas échéant, les
-  conditions de vente), constituent l'intégralité de l'accord entre vous et nous concernant
-  l'application.
+- Les présentes Conditions, avec la Politique de confidentialité, constituent l'intégralité
+  de l'accord entre vous et nous concernant l'application et Dartrak Pro.
 - Le fait de ne pas exercer un droit ne vaut pas renonciation à ce droit.
 
 ## 21. Contact

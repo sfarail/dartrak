@@ -121,6 +121,11 @@ def strip_md_head(md):
     md = re.sub(r"^(\*\*|_)(Dernière mise à jour|Last updated|Zuletzt aktualisiert|Última actualización|Ultimo aggiornamento|Última atualização)[^\n]*\n", "", md, count=1, flags=re.M)
     return title, md.strip()
 
+def md_date(md, fallback):
+    """Date de la ligne `**Dernière mise à jour : …**` / `**Last updated: …**` du Markdown (sinon `fallback`)."""
+    m = re.search(r"^(?:\*\*|_)(?:Dernière mise à jour|Last updated)\s*:\s*(.+?)(?:\*\*|_)\s*$", md, re.M)
+    return m.group(1).strip() if m else fallback
+
 # ───────────────────────────── Dartrak ─────────────────────────────
 print("Dartrak")
 crumb_home = lambda l: ("Accueil" if l == "fr" else "Home", "../")
@@ -138,15 +143,30 @@ for l in ("fr", "en"):
         canonical=f"/dartrak/privacy-policy.{l}.html", alternates=[(x, f"/dartrak/privacy-policy.{x}.html") for x in ("fr", "en")],
         eyebrow="Dartrak · Pixware Studio", h1=h1, updated=upd, lang_links=links,
         crumbs=[crumb_home(l), ("Dartrak", "./"), ("Politique de confidentialité" if l == "fr" else "Privacy policy", None)], body=inner.strip()))
+# Pages de suppression de compte (URL publique à déclarer dans le formulaire « Sécurité des données » de la Play Console)
 for l in ("fr", "en"):
-    title, md = strip_md_head((SRC / "dartrak" / f"terms-of-service.{l}.md").read_text())
+    s = (SRC / "dartrak" / f"delete-account.{l}.html").read_text()
+    inner = re.search(r'<div class="wrap">(.*)</div>\s*</body>', s, re.S).group(1)
+    inner = re.sub(r'<p class="lang">.*?</p>\s*', "", inner, flags=re.S)
+    h1 = re.search(r"<h1>(.*?)</h1>", inner, re.S).group(1); inner = re.sub(r"<h1>.*?</h1>\s*", "", inner, count=1, flags=re.S)
+    upd = re.search(r'<p class="updated">(.*?)</p>', inner, re.S).group(1); inner = re.sub(r'<p class="updated">.*?</p>\s*', "", inner, count=1, flags=re.S)
+    inner = inner.replace(f"{SITE}/legal/mentions-legales.html", "../legal/mentions-legales.html")
+    write(f"dartrak/delete-account.{l}.html", shell(
+        lang=l, langs=[l], toggle=False, title=f"{h1} · Pixware Studio",
+        desc="Comment supprimer votre compte Dartrak et vos données dans le cloud : depuis l'application ou par e-mail." if l == "fr" else "How to delete your Dartrak account and your cloud data: from the app or by e-mail.",
+        canonical=f"/dartrak/delete-account.{l}.html", alternates=[(x, f"/dartrak/delete-account.{x}.html") for x in ("fr", "en")],
+        eyebrow="Dartrak · Pixware Studio", h1=h1, updated=upd, lang_links=[(x, f"delete-account.{x}.html") for x in ("fr", "en")],
+        crumbs=[crumb_home(l), ("Dartrak", "./"), ("Supprimer le compte" if l == "fr" else "Delete account", None)], body=inner.strip()))
+for l in ("fr", "en"):
+    raw = (SRC / "dartrak" / f"terms-of-service.{l}.md").read_text()
+    title, md = strip_md_head(raw)
     body = marked(md).replace(f"{SITE}/legal/mentions-legales.html", "../legal/mentions-legales.html").replace(f"{SITE}/dartrak/", "")
     links = [(x, f"terms-of-service.{x}.html") for x in ("fr", "en")]
     write(f"dartrak/terms-of-service.{l}.html", shell(
         lang=l, langs=[l], toggle=False, title=f"{title} · Pixware Studio",
         desc="Conditions d'utilisation et licence (CGU / EULA) de l'application Dartrak." if l == "fr" else "Terms of Service and End-User License Agreement of the Dartrak app.",
         canonical=f"/dartrak/terms-of-service.{l}.html", alternates=[(x, f"/dartrak/terms-of-service.{x}.html") for x in ("fr", "en")],
-        eyebrow="Dartrak · Pixware Studio", h1=title, updated=f"{UPD[l]} : {DATE[l]}" if l == "fr" else f"{UPD[l]}: {DATE[l]}", lang_links=links,
+        eyebrow="Dartrak · Pixware Studio", h1=title, updated=f"{UPD[l]} : {md_date(raw, DATE[l])}" if l == "fr" else f"{UPD[l]}: {md_date(raw, DATE[l])}", lang_links=links,
         crumbs=[crumb_home(l), ("Dartrak", "./"), ("Conditions d'utilisation" if l == "fr" else "Terms of service", None)], body=body.strip()))
 
 # ───────────────────────────── Grimoire ─────────────────────────────
