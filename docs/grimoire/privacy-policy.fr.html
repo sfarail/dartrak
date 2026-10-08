@@ -35,87 +35,85 @@
     <header class="legal-head">
       <p class="eyebrow">Grimoire · Pixware Studio</p>
       <h1>Politique de confidentialité — Grimoire</h1>
-      <div class="legal-meta"><span class="updated">Dernière mise à jour : 16 septembre 2026</span><nav class="lang-links" aria-label="Autres langues"><span title="Français">FR</span><a href="privacy-policy.en.html" hreflang="en" title="English">EN</a></nav></div>
+      <div class="legal-meta"><span class="updated">Dernière mise à jour : 8 octobre 2026</span><nav class="lang-links" aria-label="Autres langues"><span title="Français">FR</span><a href="privacy-policy.en.html" hreflang="en" title="English">EN</a></nav></div>
     </header>
     <article class="legal">
-<p>Grimoire (« l'application », « nous ») est un livre de recettes qui se remplit en partageant un lien. Cette politique décrit les données que l'application manipule, où elles vivent, et ce qui peut — ou non — quitter votre téléphone.</p>
-<p>Principe directeur : <strong>local-first, confidentialité par défaut</strong>. Votre bibliothèque, vos photos, vos notes et votre historique restent sur votre appareil. Grimoire n'a aucun serveur qui stocke vos recettes, ne demande aucun compte et n'intègre aucun outil de publicité, de mesure d'audience ou de rapport de plantage.</p>
-<div class="callout"><p><strong>En une phrase :</strong> à ce jour, Pixware Studio ne reçoit, ne stocke et ne voit aucune donnée provenant de Grimoire. Les seules communications réseau sont celles que vous déclenchez vous-même : télécharger la page d'un lien que vous partagez, et — si vous l'activez — envoyer un texte ou une photo au fournisseur d'IA que vous avez configuré avec votre propre clé.</p></div>
-
-<h2>1. Ce qui fonctionne sans compte ni réseau</h2>
+<h2>1. En bref</h2>
+<p>Grimoire est un livre de recettes <strong>privé, sur votre téléphone</strong>. Il n'y a <strong>pas de compte</strong>, <strong>pas de publicité</strong>, <strong>pas de statistiques d'usage</strong>, <strong>pas de rapport de plantage envoyé</strong>. Vos recettes, vos notes et vos photos restent sur votre appareil.</p>
+<p>Trois fonctions, <strong>toutes facultatives et déclenchées par vous</strong>, font sortir quelque chose de votre téléphone : l'import d'un lien, la synchronisation avec votre Google Drive et l'assistance par intelligence artificielle. Elles sont décrites une par une au § 5.</p>
+<h2>2. Qui est responsable</h2>
+<p><strong>Pixware Studio</strong> (entreprise individuelle, France). Identité et coordonnées complètes de l'éditeur dans les <a href="https://pixware.app/legal/mentions-legales.html">mentions légales</a>. Contact pour toute question sur vos données : <strong>privacy@pixware.app</strong>.</p>
+<p>Nous ne recevons, ne stockons et ne voyons <strong>aucune</strong> de vos recettes.</p>
+<h2>3. Ce qui reste sur votre téléphone</h2>
+<p>Dans l'espace privé de l'application, que les autres applications ne peuvent pas lire :</p>
 <ul>
-  <li>La <strong>bibliothèque</strong> (recettes, ingrédients, étapes, photos, notes, étiquettes, livres, notes de cuisine, corbeille) est stockée dans une base de données SQLite sur l'appareil.</li>
-  <li>La <strong>recherche</strong>, l'<strong>édition</strong>, le <strong>mode cuisine</strong>, les <strong>conversions d'unités</strong>, l'<strong>estimation nutritionnelle</strong> (table CIQUAL de l'ANSES embarquée dans l'application) et l'<strong>export</strong> fonctionnent intégralement hors ligne.</li>
-  <li>Les <strong>réglages</strong> (langue, préférences d'affichage, options d'assistance IA) sont stockés localement.</li>
+  <li>vos recettes, leur source (adresse, auteur, nom du site), le texte d'origine capturé à l'import, vos notes, vos étoiles, vos étiquettes, vos livres ;</li>
+  <li>les photos de couverture et les photos que vous prenez ou choisissez ;</li>
+  <li>vos réglages ;</li>
+  <li><strong>votre clé d'API</strong>, si vous en saisissez une pour l'assistance IA, dans le coffre-fort sécurisé du téléphone. Elle n'est jamais incluse dans un export ni dans une sauvegarde.</li>
 </ul>
-<p>Dans ce mode, <strong>nous ne collectons rien</strong>, car aucune donnée ne nous parvient.</p>
-
-<h2>2. Importer un lien</h2>
-<p>Lorsque vous partagez un lien vers Grimoire — un reel Instagram, un article de blog, une page de site de recettes — <strong>votre téléphone télécharge lui-même la page</strong>, exactement comme le ferait un navigateur, puis en extrait la recette sur l'appareil.</p>
+<p>Désinstaller l'application, ou effacer ses données dans les réglages d'Android, supprime tout cela. La sauvegarde automatique d'Android n'emporte pas votre bibliothèque.</p>
+<h2>4. Ce que nous ne faisons pas</h2>
+<p>Nous n'utilisons <strong>aucun</strong> service d'analyse, de publicité, de mesure d'audience ou de rapport de plantage. Nous ne vendons rien, ne profilons personne, ne croisons rien. L'application ne demande ni votre position, ni vos contacts, ni votre micro.</p>
+<p>Une précision : si vous l'avez autorisé dans les réglages d'Android (« Utilisation et diagnostic »), Google peut recevoir des données de plantage de votre téléphone, comme pour toute application installée depuis Google Play. Cela ne passe pas par notre code ; nous n'en voyons que des statistiques agrégées dans la Play Console.</p>
+<h2>5. Ce qui quitte votre téléphone — fonction par fonction</h2>
+<h3>5.1 Importer un lien</h3>
+<p>Quand vous partagez un lien vers Grimoire ou que vous le collez, <strong>votre téléphone</strong> télécharge la page (ou la légende) auprès du site concerné, comme le ferait un navigateur. Ce site voit votre adresse IP, comme pour une visite ordinaire. Nous n'y sommes pas intermédiaires : aucune de ces requêtes ne passe par un serveur à nous. Les photos de couverture sont téléchargées de la même façon, puis gardées sur votre téléphone.</p>
+<p>Grimoire ne télécharge que les liens que <strong>vous</strong> avez fournis. Il ne parcourt rien, ne suit aucun autre lien trouvé dans une page, ne revient pas de lui-même.</p>
+<h3>5.2 Synchroniser avec Google Drive <em>(facultatif, désactivé tant que vous ne vous connectez pas)</em></h3>
+<p>Si vous connectez votre compte Google, Grimoire demande <strong>une seule autorisation</strong>, <code>drive.appdata</code> : un dossier <strong>privé de l'application</strong> dans votre Drive, que nous ne pouvons pas lire et qui n'est visible ni dans votre liste de fichiers ni pour d'autres applications. Y sont écrits vos recettes, leur capture d'origine, vos notes, vos étiquettes, vos livres et l'état de la corbeille, pour les retrouver sur vos autres appareils. Les photos que vous avez prises vous-même n'y sont pas envoyées.</p>
+<p>Vos données restent dans <strong>votre</strong> compte Google, soumises aux conditions de Google. Vous pouvez à tout moment toucher « Effacer la copie sur Drive » : Grimoire supprime tout ce qu'il y garde et retire son accès. Vous pouvez aussi retirer l'accès depuis votre compte Google (<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>).</p>
+<h3>5.3 L'assistance par intelligence artificielle <em>(facultative, désactivée par défaut)</em></h3>
+<p>Elle ne fonctionne qu'avec <strong>votre propre clé d'API</strong>, que vous saisissez dans les réglages. Le fournisseur est <strong>Z.AI</strong>, dont le service est exploité par JINGSHENG HENGXING TECHNOLOGY PTE. LTD., à Singapour (<a href="https://docs.z.ai/legal-agreement/privacy-policy">https://docs.z.ai/legal-agreement/privacy-policy</a>). Nous n'avons aucun accès à ces échanges et n'en recevons aucune copie.</p>
+<p>Ce que Grimoire envoie à Z.AI, <strong>uniquement pour la recette concernée et seulement quand l'assistance est activée</strong>, selon l'action :</p>
+<table>
+<thead><tr><th>Action</th><th>Ce qui est envoyé</th></tr></thead>
+<tbody>
+<tr><td>Compléter une recette</td><td>le texte d'origine capturé à l'import (douze mille caractères au plus), ce qui a déjà été trouvé, la langue de l'application</td></tr>
+<tr><td>Améliorer une recette</td><td>son titre, ses portions, son temps total, ses ingrédients, ses étapes, la langue</td></tr>
+<tr><td>Mélanger deux recettes</td><td>le titre, les portions, les ingrédients et les étapes des deux recettes, et la consigne que vous avez tapée</td></tr>
+<tr><td>Lire une photo</td><td>la photo, rognée, que vous avez prise ou choisie</td></tr>
+</tbody>
+</table>
+<p>Le texte d'origine peut contenir ce que l'auteur du post a écrit, y compris un nom ou un identifiant. <strong>Ne sont jamais envoyés</strong> : votre identité, un identifiant de votre appareil, votre adresse e-mail, vos notes personnelles, vos étoiles. Le fournisseur voit, en revanche, votre adresse IP et votre clé, comme tout service que l'on appelle depuis un téléphone.</p>
+<p>Avant la première dépense automatique, l'application vous prévient et vous laisse la désactiver. Chaque action manuelle peut vous demander confirmation. Les résultats de l'IA sont <strong>des propositions</strong> : selon l'action, ils complètent une fiche, remplacent son titre et ses étapes (jamais les quantités) ou créent une nouvelle recette, et ils peuvent contenir des erreurs. Vérifiez-les avant de cuisiner.</p>
+<h3>5.4 Partager une recette ou un livre</h3>
+<p>« Envoyer » produit un fichier (ou une page web) et ouvre le menu de partage d'Android : <strong>c'est vous qui choisissez</strong> l'application et le destinataire. Le fichier contient la recette et vos notes ; il ne contient ni vos étoiles, ni le nombre de fois que vous l'avez cuisinée, ni les étiquettes que vous avez écrites vous-même.</p>
+<h3>5.5 Sauvegarde et export</h3>
+<p>« Exporter » et la sauvegarde dans un dossier produisent un fichier <strong>que vous placez où vous voulez</strong> (votre Drive, un autre service, votre ordinateur). Nous n'y avons pas accès.</p>
+<h2>6. Les autorisations d'Android, et pourquoi</h2>
+<table>
+<thead><tr><th>Autorisation</th><th>Pour quoi</th></tr></thead>
+<tbody>
+<tr><td>Internet</td><td>importer un lien, synchroniser avec Drive, appeler l'IA si vous l'avez activée</td></tr>
+<tr><td>Appareil photo</td><td>photographier une recette écrite (lecture par l'IA, si activée) ; geste de la main en mode cuisine, <strong>seulement si vous l'allumez</strong></td></tr>
+<tr><td>Notifications</td><td>vous prévenir quand un minuteur sonne, écran verrouillé ; demandée au premier minuteur</td></tr>
+<tr><td>Vibration, maintien de l'écran allumé</td><td>les minuteurs, le mode cuisine</td></tr>
+<tr><td>Redémarrage de l'appareil</td><td>reprogrammer les minuteurs après un redémarrage</td></tr>
+</tbody>
+</table>
+<p><strong>La caméra en mode cuisine.</strong> Le geste de la main n'ouvre la caméra frontale que lorsque le mode cuisine est à l'écran avec son interrupteur allumé. Les images restent en mémoire le temps d'une détection puis sont effacées : <strong>jamais enregistrées, jamais montrées, jamais envoyées</strong>. Seule la position de la main est utilisée.</p>
+<p><strong>Le presse-papiers.</strong> À l'ouverture, Grimoire peut vous proposer d'importer un lien que vous venez de copier. Il lit d'abord la seule description du contenu copié, ne lit pas le texte d'un contenu signalé comme sensible, et <strong>ne télécharge rien avant que vous touchiez « Importer »</strong>.</p>
+<p><strong>Une erreur dans l'application.</strong> Si un écran plante, Grimoire propose de partager le message technique par le menu de partage d'Android : rien n'est envoyé sans votre choix, et le message ne contient pas vos recettes.</p>
+<h2>7. Combien de temps, et comment tout effacer</h2>
 <ul>
-  <li>La requête part de votre appareil vers le site source. <strong>Elle ne transite pas par nos serveurs.</strong> Le site source voit votre adresse IP, comme pour n'importe quelle visite ; sa propre politique de confidentialité s'applique à cette visite.</li>
-  <li>L'adresse du lien, le contenu récupéré (texte, données structurées) et la photo de couverture sont <strong>conservés localement</strong>. C'est ce qui permet « voir l'original » à tout moment et de réanalyser la recette plus tard avec un extracteur amélioré. La couverture est mise en cache sur l'appareil, car les liens d'images des réseaux sociaux expirent au bout de quelques jours.</li>
-  <li>L'<strong>import en masse</strong> à partir d'une archive d'export (par exemple l'export officiel de vos données Instagram) est traité <strong>entièrement hors ligne</strong>. Si vous choisissez de réessayer un post dont l'archive ne contenait pas la légende, la récupération se fait en ligne, depuis votre téléphone, comme au point précédent.</li>
+  <li><strong>Sur votre téléphone</strong> : tant que vous gardez l'application. Une recette supprimée reste trente jours dans la corbeille, puis est effacée.</li>
+  <li><strong>Sur votre Drive</strong> : jusqu'à ce que vous touchiez « Effacer la copie sur Drive ».</li>
+  <li><strong>Chez Z.AI</strong> : selon sa propre politique, que nous ne maîtrisons pas.</li>
 </ul>
-
-<h2>3. Partage depuis d'autres applications</h2>
-<p>Grimoire s'enregistre comme cible de partage Android pour le texte, les liens, les images et les archives. Ce que vous partagez est traité localement et n'est conservé que s'il en résulte une recette — ou une entrée dans le journal des imports (§8).</p>
-
-<h2>4. Photos et appareil photo</h2>
-<ul>
-  <li>Vous pouvez illustrer une recette avec vos propres photos (galerie ou appareil photo). Les autorisations correspondantes ne sont demandées <strong>qu'au moment</strong> où vous utilisez la fonction. Ces photos restent sur l'appareil.</li>
-  <li><strong>Photographier une recette écrite</strong> pour la transformer en fiche nécessite l'assistance IA (§5). Dans ce cas, et seulement si vous avez activé cette assistance, la photo est envoyée au fournisseur que vous avez choisi. Sans assistance IA activée, rien ne part.</li>
-</ul>
-
-<h2>5. Assistance IA optionnelle — avec votre propre clé</h2>
-<p>La grande majorité des imports est traitée par un extracteur déterministe, sur le téléphone, sans intelligence artificielle. Pour les cas où il échoue (légende vide, recette présente uniquement dans la vidéo) et pour quelques fonctions d'assistance (compléter un import, améliorer une fiche, mélanger deux recettes, lire une photo), Grimoire propose une <strong>assistance IA désactivée par défaut</strong>.</p>
-<ul>
-  <li>Elle fonctionne avec <strong>votre propre clé d'API</strong>, auprès d'un fournisseur de votre choix parmi ceux pris en charge (à ce jour : Anthropic et Z.AI). La clé est stockée dans le <strong>stockage sécurisé du système</strong> (Android Keystore) et n'est jamais transmise à Pixware Studio.</li>
-  <li><strong>Ce qui est envoyé</strong> au fournisseur, uniquement lorsque vous déclenchez l'action : le texte à analyser (légende, titre, ingrédients et étapes de la recette concernée) ou la photo que vous soumettez. <strong>Jamais votre bibliothèque entière</strong>, ni vos réglages, ni votre identité.</li>
-  <li>Ces appels vont <strong>directement de votre téléphone au fournisseur</strong>. Pixware Studio n'est pas un intermédiaire et ne voit pas ces échanges. Le traitement est régi par la politique de confidentialité et les conditions du fournisseur que vous avez choisi.</li>
-  <li>Un <strong>quota hebdomadaire</strong>, compté sur l'appareil, et l'option « Me prévenir avant chaque dépense » (activée par défaut) affichent le coût mesuré et ce qu'il reste avant tout envoi.</li>
-  <li>L'assistance IA ne réécrit jamais les quantités d'une recette.</li>
-</ul>
-<p class="note">Un palier d'assistance IA hébergé par Pixware Studio, utilisable sans clé personnelle, est à l'étude. S'il est proposé, il sera facultatif, décrit précisément dans cette politique <em>avant</em> son activation (données transmises, fournisseur, durée de conservation), et la date de mise à jour en haut de page sera modifiée.</p>
-
-<h2>6. Minuteurs et notifications</h2>
-<p>En mode cuisine, les minuteurs programment des <strong>notifications locales</strong> afin de sonner même lorsque l'écran est verrouillé. Elles sont créées sur l'appareil : aucun jeton push, aucun serveur, aucune activité réseau. L'autorisation de notification est demandée au premier minuteur que vous lancez — jamais au premier démarrage de l'application.</p>
-
-<h2>7. Export et partage</h2>
-<p>Vous pouvez exporter votre bibliothèque (archive ZIP versionnée, page web imprimable, fichier <code>.paprikarecipes</code>, JSON-LD schema.org) ou partager une recette via la feuille de partage de votre appareil. La destination de ces fichiers relève entièrement de votre choix et de votre contrôle. La restauration d'un export fonctionne hors ligne et sans compte.</p>
-
-<h2>8. Diagnostics d'import</h2>
-<p>Lorsqu'un lien n'a pas pu devenir une recette, Grimoire l'inscrit dans un <strong>journal des imports</strong> avec la raison de l'échec, pour vous permettre de réessayer. Ce journal est <strong>local, consultable par vous et jamais transmis</strong>. Nous ne recevons aucune télémétrie, anonyme ou non.</p>
-
-<h2>9. Ce que Grimoire ne fait pas</h2>
-<ul>
-  <li>Aucune publicité, aucun SDK publicitaire.</li>
-  <li>Aucune mesure d'audience, aucun pistage, aucun rapport de plantage envoyé.</li>
-  <li>Aucun compte obligatoire ; aucune synchronisation cloud n'est active à ce jour.</li>
-  <li>Aucune vente, location ni partage de données à des tiers.</li>
-</ul>
-
-<h2>10. Vos droits (RGPD)</h2>
-<ul>
-  <li><strong>Données locales</strong> : vous en avez le contrôle direct. Supprimer une recette, vider la corbeille, effacer les données de l'application ou la désinstaller supprime les informations correspondantes de votre appareil.</li>
-  <li><strong>Données transmises à un fournisseur d'IA</strong> (si vous avez activé cette option) : elles sont traitées sous la responsabilité de ce fournisseur, dans le cadre du contrat qui vous lie à lui. Exercez vos droits directement auprès de lui.</li>
-  <li>Pixware Studio ne détenant aucune donnée vous concernant issue de l'application, une demande d'accès ou d'effacement qui nous serait adressée n'aurait, à ce jour, rien à retourner. Nous répondons néanmoins à toute question à l'adresse indiquée ci-dessous.</li>
-</ul>
-
-<h2>11. Mineurs</h2>
-<p>Grimoire ne collecte pas sciemment de données personnelles concernant des enfants. L'application ne contient aucune publicité ni aucune fonction sociale.</p>
-
-<h2>12. Évolutions envisagées</h2>
-<p>Des fonctions optionnelles de <strong>sauvegarde et de synchronisation entre appareils</strong> sont envisagées. Si elles sont proposées, elles resteront facultatives et seront décrites ici avant leur activation, avec la liste des données concernées et des sous-traitants impliqués.</p>
-
-<h2>13. Modifications de cette politique</h2>
-<p>Nous pouvons mettre à jour cette politique à mesure que l'application évolue. Les modifications importantes seront signalées par la mise à jour de la date en haut de page. La poursuite de l'utilisation après une mise à jour vaut acceptation de la politique révisée.</p>
-
-<h2>14. Contact et responsable du traitement</h2>
-<p>Pour toute question relative à la confidentialité ou pour exercer vos droits :</p>
-<p><strong>E-mail :</strong> <a href="mailto:privacy@pixware.app">privacy@pixware.app</a></p>
-<p><strong>Responsable du traitement :</strong> Pixware Studio (entreprise individuelle, France). Identité et coordonnées complètes de l'éditeur dans les <a href="../legal/mentions-legales.html">mentions légales</a>.</p>
-<p class="foot">Grimoire ne contient aucune publicité et aucun pistage. Ses imports sont illimités, gratuits et fonctionnent hors ligne par conception.</p>
+<h2>8. Vos droits</h2>
+<p>Conformément au règlement général sur la protection des données, vous pouvez demander l'accès, la rectification, l'effacement, la limitation, l'opposition et la portabilité. <strong>Presque tout se fait sans nous</strong> : vos données sont sur votre téléphone, l'export est gratuit et lisible, la suppression est un geste. Pour toute demande, écrivez à <strong>privacy@pixware.app</strong>.</p>
+<p>Vous pouvez aussi saisir l'autorité de contrôle : en France, la CNIL (<a href="https://www.cnil.fr/fr/plaintes">https://www.cnil.fr/fr/plaintes</a>).</p>
+<h2>9. Les enfants</h2>
+<p>Grimoire s'adresse aux <strong>adultes</strong> et ne collecte sciemment aucune donnée d'un enfant. <em>[À aligner sur le public cible déclaré dans la Console.]</em></p>
+<h2>10. Transferts hors de l'Union européenne</h2>
+<p>Il n'y en a qu'un, <strong>facultatif et déclenché par vous</strong> : l'envoi à Z.AI (Singapour) de ce que décrit le § 5.3. Il ne se produit que si vous avez saisi votre propre clé et activé l'assistance. Si vous utilisez Google Drive, Google traite vos données selon ses propres conditions.</p>
+<h2>11. Sécurité</h2>
+<p>Les échanges réseau utilisent HTTPS. Votre clé d'API est dans le coffre-fort sécurisé du téléphone. L'espace privé de l'application n'est pas lisible par les autres applications.</p>
+<h2>12. Modifications</h2>
+<p>Si cette politique change de façon importante, la nouvelle version sera publiée à cette adresse et la date en tête sera mise à jour. L'application n'envoie rien à votre insu : un changement qui élargirait ce qui quitte votre téléphone vous serait montré dans l'application.</p>
+<h2>13. Contact</h2>
+<p><strong>Pixware Studio</strong> — <strong>privacy@pixware.app</strong> (vos données) · <strong>contact@pixware.app</strong> (tout le reste) — identité et adresse dans les <a href="https://pixware.app/legal/mentions-legales.html">mentions légales</a>.</p>
     </article>
   </main>
   <footer class="site-footer">

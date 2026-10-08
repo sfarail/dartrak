@@ -12,6 +12,8 @@ SRC, OUT, SITE = ROOT / "legal-src", ROOT / "docs", "https://pixware.app"
 
 DATE = {"fr": "16 septembre 2026", "en": "16 September 2026", "de": "16. September 2026",
         "es": "16 de septiembre de 2026", "it": "16 settembre 2026", "pt": "16 de setembro de 2026"}
+# Date propre à chaque page : DATE est commune, la bumper redaterait toutes les politiques.
+PAGE_DATE = {"grimoire": {"fr": "8 octobre 2026", "en": "8 October 2026"}}
 UPD = {"fr": "Dernière mise à jour", "en": "Last updated", "de": "Zuletzt aktualisiert",
        "es": "Última actualización", "it": "Ultimo aggiornamento", "pt": "Última atualização"}
 LANGNAME = {"fr": "Français", "en": "English", "de": "Deutsch", "es": "Español", "it": "Italiano", "pt": "Português"}
@@ -178,7 +180,7 @@ for l in ("fr", "en"):
         lang=l, langs=[l], toggle=False, title=f"{h1} · Pixware Studio",
         desc="Politique de confidentialité de l'application Grimoire (livre de recettes local-first)." if l == "fr" else "Privacy policy of the Grimoire app (local-first cookbook).",
         canonical=f"/grimoire/privacy-policy.{l}.html", alternates=[(x, f"/grimoire/privacy-policy.{x}.html") for x in ("fr", "en")],
-        eyebrow="Grimoire · Pixware Studio", h1=h1, updated=f"{UPD[l]} : {DATE[l]}" if l == "fr" else f"{UPD[l]}: {DATE[l]}",
+        eyebrow="Grimoire · Pixware Studio", h1=h1, updated=f"{UPD[l]} : {PAGE_DATE['grimoire'][l]}" if l == "fr" else f"{UPD[l]}: {PAGE_DATE['grimoire'][l]}",
         lang_links=[(x, f"privacy-policy.{x}.html") for x in ("fr", "en")],
         crumbs=[crumb_home(l), ("Grimoire", "./"), ("Politique de confidentialité" if l == "fr" else "Privacy policy", None)], body=body))
 
