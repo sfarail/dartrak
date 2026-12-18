@@ -1,8 +1,8 @@
-<!-- Version of 2026-10-08, published on pixware.app; lawyer review still to do (L-01 of docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). The French version is canonical. REVIEW POINTS: (1) digital-content sales terms (§13): pre-contract information, express waiver of the right of withdrawal (the Dartrak Pro screen collects it before payment: box unticked by default, button inactive, nothing recorded; the buyer only gets the Google Play receipt: confirmation of the contract on a durable medium, L221-13, to examine), refunds through Google Play, conformity guarantee, consumer mediator to appoint (§18 says the name will be given before sales open); (2) meaning of "lifetime" (the app's availability, §13.3); (3) licence notices (§11): the "Credits & licences" screen lists the JavaScript libraries and their licences, but ships neither the full licence texts (MIT, BSD, Apache-2.0, OFL), nor the NOTICE files of the Apache-2.0 components, nor the list of native Android dependencies (Maven: LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…); (4) camera model licence: Ultralytics AGPL-3.0 lineage and DeepDarts licence to confirm (src/assets/models/ATTRIBUTION.md), risk accepted by the PO on 2026-09-30 pending an opinion. -->
+<!-- Version of 2026-12-18 (§13: yearly or lifetime), NOT YET published on pixware.app (the online version is the 2026-10-08 one); lawyer review still to do (L-01 of docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). The French version is canonical. REVIEW POINTS: (1) digital-content sales terms (§13): pre-contract information, yearly subscription with tacit renewal (information before renewal, online cancellation: the text points to Google Play and the "Manage my subscription" button, to be checked), launch price with no struck-through price, express waiver of the right of withdrawal (the Dartrak Pro screen collects it before payment: box unticked by default, button inactive, nothing recorded; the buyer only gets the Google Play receipt: confirmation of the contract on a durable medium, L221-13, to examine), refunds through Google Play, conformity guarantee, consumer mediator to appoint (§18 says the name will be given before sales open); (2) meaning of "lifetime" (the app's availability, §13.3); (3) licence notices (§11): the "Credits & licences" screen lists the JavaScript libraries and their licences, but ships neither the full licence texts (MIT, BSD, Apache-2.0, OFL), nor the NOTICE files of the Apache-2.0 components, nor the list of native Android dependencies (Maven: LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…); (4) camera model licence: Ultralytics AGPL-3.0 lineage and DeepDarts licence to confirm (src/assets/models/ATTRIBUTION.md), risk accepted by the PO on 2026-09-30 pending an opinion. -->
 
 # Terms of Use, Licence and Terms of Sale — Dartrak
 
-**Last updated: 8 October 2026**
+**Last updated: 18 December 2026**
 
 These terms ("Terms") govern your use of the Dartrak mobile application ("the app",
 "Dartrak") and the purchase of Dartrak Pro. By downloading, installing or using the app,
@@ -124,27 +124,49 @@ are shown in the app (**Settings → About → Credits & licences**).
 
 ### 13.1 Subject
 
-**Dartrak Pro** is **digital content** sold in the app as a **one-time purchase** (no
-subscription). It unlocks the features described on the Dartrak Pro screen at the time of
-purchase, including the features in test (camera scoring, voice entry), cloud sync of your
-games, advanced statistics, replay, friends' statistics and the game-mode pack. **Dartrak's
-game core is and will remain free** and does not depend on this purchase.
+**Dartrak Pro** is **digital content** sold in the app, as you choose:
+
+- **lifetime**: a **one-time purchase**, with no renewal;
+- **yearly**: a **one-year subscription** that **renews automatically** (§13.3).
+
+It unlocks the features described on the Dartrak Pro screen at the time of purchase,
+including the features in test (camera scoring, voice entry), cloud sync of your games,
+advanced statistics, replay, friends' statistics, the game-mode pack, the adaptive
+trainings and the support email with a diagnostic attached (what the app puts in it is
+described in the privacy policy, §8). **Dartrak's game core is and will remain free** and
+does not depend on this purchase.
 
 ### 13.2 Price and payment
 
-- The price is shown **including all taxes** in the app and on Google Play at the time of
-  purchase, in your country's currency.
-- Payment is processed exclusively by **Google Play**. The sales contract is formed when
-  Google Play confirms your payment.
+- The price of each option is shown **including all taxes** in the app and on Google Play
+  at the time of purchase, in your country's currency. A **launch price** may be offered
+  for a limited time, with its end date: the price that applies is the one shown when you
+  pay, and it no longer changes for a lifetime purchase.
+- Payment is processed exclusively by **Google Play**, with the payment method of your
+  Google Play account. The sales contract is formed when Google Play confirms your payment.
+- For the subscription, the first payment is made at purchase, then at each yearly due date
+  for as long as the subscription is not cancelled.
 
-### 13.3 Delivery and duration
+### 13.3 Delivery, duration and cancellation
 
 - Dartrak Pro is delivered **immediately** once the payment is confirmed.
 - The purchase is tied to your **Google Play account**: you can **restore** it on another
-  Android device signed in to the same account ("Restore" button on the Dartrak Pro
-  screen).
+  Android device signed in to the same account ("Restore purchases" button on the Dartrak
+  Pro screen).
 - "**Lifetime**" means the whole period during which the app and its updates are
   available.
+- **Yearly subscription.** It lasts **one year** from the purchase, then **renews
+  automatically** for one-year periods, at the price shown by Google Play, until you
+  cancel it. You can **cancel it at any time, online, at no cost and without giving a
+  reason**: from the app ("Manage my subscription") or from Google Play (Payments &
+  subscriptions → Subscriptions). Cancelling takes effect **at the end of the period
+  already paid**: Dartrak Pro stays active until that date.
+- **Price change.** A change to the subscription price applies only after Google Play has
+  notified you, under its rules; you can cancel before it applies.
+- **End of the subscription.** The Pro features lock again. You **keep** your games, your
+  file export and your cloud copy (sync resumes if you subscribe again or go lifetime).
+- **Going lifetime.** A lifetime purchase does not end a running subscription: cancel it
+  in Google Play to stop being charged (the app reminds you).
 - The features in test may change, be improved or replaced; they are presented as such
   before the purchase.
 
@@ -155,10 +177,11 @@ game core is and will remain free** and does not depend on this purchase.
 - This right **cannot be exercised** for digital content not supplied on a tangible medium
   whose performance has begun **with your prior express consent** and your **express
   waiver** of your right of withdrawal (article L221-28, 13°).
-- **Before any payment**, the Dartrak Pro screen asks you to tick a box, unticked by
-  default: "I ask for Dartrak Pro to be provided immediately, and I acknowledge that I
-  thereby waive my 14-day right of withdrawal." The purchase button stays inactive until the
-  box is ticked. Dartrak Pro being provided as soon as the payment is confirmed, you no
+- **Before any payment**, for the option you chose (lifetime or yearly), the Dartrak Pro
+  screen asks you to tick a box, unticked by default: "I ask for Dartrak Pro to be provided
+  immediately, and I acknowledge that I thereby waive my 14-day right of withdrawal." The
+  purchase button stays inactive until the box is ticked, and the box unticks itself if you
+  change option. Dartrak Pro being provided as soon as the payment is confirmed, you no
   longer have a right of withdrawal for that purchase.
 - Google Play sends you the confirmation of your order. It does not replace the legal
   conformity guarantee (§13.6) or the refunds described in §13.5.
@@ -167,6 +190,8 @@ game core is and will remain free** and does not depend on this purchase.
 
 - Refunds are handled under **Google Play's rules**: you can request one from your Google
   Play account (https://support.google.com/googleplay).
+- Cancelling a subscription does not, by itself, refund the current period, which is
+  already paid, except as the law or Google Play provides.
 - You can also write to support@pixware.app: we review every request, in particular when a
   technical problem prevents you from using Dartrak Pro.
 

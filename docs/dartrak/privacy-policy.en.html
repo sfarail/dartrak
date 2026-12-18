@@ -35,7 +35,7 @@
     <header class="legal-head">
       <p class="eyebrow">Dartrak · Pixware Studio</p>
       <h1>Privacy Policy — Dartrak</h1>
-      <div class="legal-meta"><span class="updated">Last updated: 8 October 2026</span><nav class="lang-links" aria-label="Other languages"><a href="privacy-policy.fr.html" hreflang="fr" title="Français">FR</a><span title="English">EN</span></nav></div>
+      <div class="legal-meta"><span class="updated">Last updated: 18 December 2026</span><nav class="lang-links" aria-label="Other languages"><a href="privacy-policy.fr.html" hreflang="fr" title="Français">FR</a><span title="English">EN</span></nav></div>
     </header>
     <article class="legal">
 <p>Dartrak (&quot;the app&quot;, &quot;we&quot;, &quot;us&quot;) is a darts scoring and training application. This policy explains what data the app handles, where it is stored, who can see it, and your rights.</p>
@@ -43,33 +43,47 @@
     <ul>
       <li>you <strong>sign in</strong> with Google to use the account, friends or cloud sync (§5);</li>
       <li>you <strong>open the Dartrak Pro screen, buy or restore Pro</strong>: the app contacts Google Play and RevenueCat to show the price and check the purchase; if you own Pro, it re-checks your purchase at launch (§6);</li>
-      <li>you tick <strong>&quot;Help improve the camera&quot;</strong> and are signed in: the camera's reading rate of your games is sent to us (§2);</li>
+      <li>you have <strong>Dartrak Pro</strong>, you tick <strong>&quot;Help improve the camera&quot;</strong> and are signed in: measurements of the camera on your games (reads, duration, speed, phone) are sent to us (§2);</li>
       <li>you use <strong>voice entry</strong>: your phone's speech recognition may use Google's speech service, depending on its settings (§3);</li>
       <li>your phone's <strong>Android backup</strong> is on: it may include the app's database (§7);</li>
       <li>you <strong>export or share</strong> a file or an image yourself (§8).</li>
     </ul>
-    <p>We <strong>do not</strong> use any analytics, tracking, advertising or crash-reporting service. The only measurement that can reach us, the camera's reading rate, is sent only if you tick &quot;Help improve the camera&quot; yourself (§2). We do not sell, rent or share your data with third parties for marketing.</p>
+    <p>We <strong>do not</strong> use any analytics, tracking, advertising or crash-reporting service. The only measurement that can reach us, the camera's one described in §2, is sent only if you have Dartrak Pro and tick &quot;Help improve the camera&quot; yourself. We do not sell, rent or share your data with third parties for marketing.</p>
     <h2>1. What stays on your device</h2>
     <p>Without an account, Dartrak runs entirely on your device:</p>
     <ul>
       <li><strong>game data</strong> (players and their names, avatars, games, visits, statistics, drills, goals) is stored locally in a SQLite database;</li>
-      <li><strong>settings</strong> (language, display, sound, reminders) and, if you use the camera, its <strong>calibrations</strong>, <strong>precision counters</strong>, <strong>reading history</strong> (how many darts it read in each game) and the start date of its <strong>trial</strong> are stored locally;</li>
+      <li><strong>settings</strong> (language, display, sound, reminders) and, if you use the camera, its <strong>calibrations</strong>, <strong>precision counters</strong>, <strong>reading history</strong> (how many darts it read in each game, how long it lasted, the camera's speed and your phone's model) and the start date of its <strong>trial</strong> are stored locally, with or without Dartrak Pro and whether or not you ticked the box;</li>
       <li>no internet connection is needed to play.</li>
     </ul>
     <p>In this mode <strong>we receive nothing</strong>: no data ever reaches us.</p>
     <h2>2. Camera — camera scoring (Dartrak Pro, feature in test, Android)</h2>
     <p>Camera scoring films the board during the game to read your darts.</p>
     <ul>
-      <li>Frames are <strong>analysed on the device</strong>, in memory, by a model bundled with the app. <strong>No image is sent</strong> or saved: only the scores it reads enter your game.</li>
+      <li>Frames are <strong>analysed on the device</strong>, in memory, by a model bundled with the app. <strong>No image is sent</strong> or saved: scores and, for camera-read darts that you do not correct, their <strong>estimated position on the board</strong> (two coordinates and a confidence value) enter your game for replay and spatial statistics. Corrected and manually entered darts have no camera position. These numbers stay on the device unless you export, share or sync the game (§5, §8); they are <strong>not</strong> added to the measurements sent by &quot;Help improve the camera&quot;. A small square around each dart it reads stays in memory until the visit is validated, so a long press on the dart shows you what the camera saw; it is then discarded.</li>
       <li>Camera permission is requested <strong>only</strong> the first time you start the camera in a game or a drill (📷 button).</li>
       <li>Without Dartrak Pro, the camera is <strong>free for 3 days</strong> from its first use, with nothing to accept. The trial's start date and the number of games played with the camera stay on the device.</li>
       <li><strong>Internal test builds</strong> (handed to testers, outside Google Play) may save diagnostic images on the device, in the app's private storage. They are <strong>never sent automatically</strong>.</li>
     </ul>
-    <h3>Help improve the camera (optional, off by default)</h3>
+    <h3>Help improve the camera (Dartrak Pro, optional, off by default)</h3>
     <ul>
-      <li>If you tick this box (Settings → Features in testing) and are signed in, the app sends, for each game played with the camera: the number of darts the camera read, the number of darts typed or struck off, the game mode, the date, and the versions of the detection model and of the app. <strong>No image, no score, no player name.</strong></li>
-      <li>This data is tied to your account and hosted by Supabase (§5). It is used <strong>only</strong> to measure and improve the camera's accuracy (by model, version, mode and player). We look at it as statistics.</li>
-      <li><strong>Unticking the box deletes the data sent</strong> (at your next sign-in if you are no longer signed in). Deleting the account deletes it too.</li>
+      <li>This box is <strong>reserved for Dartrak Pro owners</strong>. If you tick it (Settings → Features in
+    testing) and are signed in, the app sends, for each game played with the camera:<ul>
+      <li>the <strong>number of darts</strong> the camera read, typed or struck off, including how many typed
+    darts were <strong>misses</strong>; and, for the darts typed, the <strong>reason</strong>: the camera read
+    another value, read nothing, read the right value without enough confidence, or the
+    app set its read aside, or you were already correcting by hand;</li>
+      <li><strong>how the game ended</strong> (played to the end or left) and its <strong>duration</strong>;</li>
+      <li>the camera's <strong>speed</strong>: response time (median and 95th percentile) and analysis frame rate;</li>
+      <li>how many times the <strong>board moved</strong> in front of the camera or the camera had to <strong>re-aim</strong>, and the measure of your board's treble inner edge;</li>
+      <li>your <strong>phone's model</strong> and its <strong>Android version</strong> (no serial number, no advertising ID, no device identifier);</li>
+      <li>the game mode, the <strong>day</strong> of the game (not the time), and the versions of the detection model and of the app.</li>
+    </ul>
+    </li>
+      <li><strong>When you tick the box, the games already played with the camera are sent too</strong> (each time you tick it again).</li>
+      <li><strong>No image, no score, no player name.</strong></li>
+      <li>This data is tied to your account and hosted by Supabase (§5). It is used <strong>only</strong> to measure and improve the camera's accuracy and speed (by model, version, mode, phone and player). We look at it as statistics.</li>
+      <li><strong>Unticking the box deletes the data sent</strong> (at your next sign-in if you are no longer signed in), even if you no longer have Dartrak Pro. Deleting the account deletes it too. Without Dartrak Pro, nothing is sent.</li>
     </ul>
     <h2>3. Microphone and voice entry (Dartrak Pro, feature in test)</h2>
     <p>Voice entry uses the microphone and your <strong>system's speech recognition</strong> to transcribe spoken scores (e.g. &quot;treble twenty&quot;).</p>
@@ -86,7 +100,8 @@
     <ul>
       <li><strong>Account</strong>: your account identifier, your <strong>email address</strong>, your Google <strong>name</strong> and <strong>profile photo</strong> (you can replace the name with a nickname in the app), your level and your dart type.</li>
       <li><strong>Friends</strong>: the friend requests and friendships you create or accept.</li>
-      <li><strong>Synced games</strong> (with Dartrak Pro): your games, visits, scores and statistics, with the <strong>names of the players</strong> in those games, including the <strong>guests</strong> you type in.</li>
+      <li><strong>Synced games</strong> (with Dartrak Pro): your games, visits, scores and statistics, including any saved <strong>camera-estimated dart positions</strong>, with the <strong>names of the players</strong> in those games, including the <strong>guests</strong> you type in.</li>
+      <li><strong>Theme</strong> (with Dartrak Pro): your light or dark choice, so that your other signed-in devices show it too. It syncs by default; untick &quot;Sync the theme&quot; (Settings → Account &amp; sync) and it is erased from the cloud.</li>
       <li><strong>Camera reading</strong> (only if you ticked &quot;Help improve the camera&quot;): see §2.</li>
     </ul>
     <h3>Who can see what</h3>
@@ -100,23 +115,24 @@
     <h3>Hosting</h3>
     <p>Account and sync data are hosted by <strong>Supabase</strong>, our processor, in the European Union (Frankfurt region, eu-central-1). Supabase's data processing agreement (DPA), which incorporates the European Union's standard contractual clauses, is part of its terms of service.</p>
     <h2>6. Purchases — Dartrak Pro</h2>
-    <p>Dartrak Pro is a <strong>one-time purchase</strong> made in the app.</p>
+    <p>Dartrak Pro is bought in the app, <strong>for life</strong> (one-time purchase) or <strong>yearly</strong> (a yearly subscription that renews automatically and can be cancelled at any time in Google Play or from the app; terms of use, §13).</p>
     <ul>
       <li><strong>Payment</strong> is processed by <strong>Google Play</strong>, under its terms and privacy policy. <strong>We never receive your payment details</strong>; Google passes us the order information (number, date, country, amount).</li>
-      <li><strong>RevenueCat, Inc.</strong> (United States), our processor, verifies and restores your purchases. It receives an <strong>anonymous purchase identifier</strong> generated by the app, <strong>your purchase history</strong> (product, date, Google Play purchase token) and the technical information it needs (platform, app version, store country). It receives neither your email, nor your name, nor your games.</li>
+      <li><strong>RevenueCat, Inc.</strong> (United States), our processor, verifies and restores your purchases. It receives an <strong>anonymous purchase identifier</strong> generated by the app, <strong>your purchase history</strong> (product, date, Google Play purchase token and, for a subscription, its end date and renewal status) and the technical information it needs (platform, app version, store country). It receives neither your email, nor your name, nor your games.</li>
       <li>The transfer to the United States relies on the European Union's <strong>standard contractual clauses</strong>, incorporated in RevenueCat's data processing agreement (DPA), which is part of its terms of service.</li>
-      <li>Before payment, the Dartrak Pro screen asks you to tick a box: you ask for Dartrak Pro to be provided immediately and acknowledge that you thereby waive your right of withdrawal (terms of use, §13.4). This choice is <strong>neither recorded nor sent</strong>; the proof of the purchase is the Google Play order.</li>
+      <li>Before payment, the Dartrak Pro screen asks you to tick a box: you ask for Dartrak Pro to be provided immediately and acknowledge that you thereby waive your right of withdrawal, for the option you chose (terms of use, §13.4). This choice is <strong>neither recorded nor sent</strong>; the proof of the purchase is the Google Play order.</li>
     </ul>
     <h2>7. Android backup</h2>
     <p>Android's automatic backup is turned on for Dartrak. If <strong>Google backup</strong> is on for your phone, the app's <strong>local database</strong> may be included in your Google account's backup, then restored when you reinstall the app or set up a new phone. It holds in particular your players and their names, your games, throws and statistics, your settings, the camera's calibrations and counters, the Dartrak Pro status and, if you are signed in, your account's email address and photo.</p>
     <p>It does <strong>not</strong> hold your <strong>sign-in tokens</strong> (you will have to sign in again after a restore), RevenueCat's identifiers or the camera's diagnostic files. Google manages this backup, under your phone's settings and Google's privacy policy: <strong>we have no access to it</strong>. You can turn it off in the Android settings (usually Settings → Google → Backup) or delete the existing backup from your Google account.</p>
     <h2>8. Export and sharing</h2>
     <p>You can export your data (JSON file, CSV spreadsheet) or share an image from the app, through the phone's share sheet. Where it goes is your choice.</p>
+    <p><strong>Write to support with a diagnostic (Dartrak Pro).</strong> From Settings → About, the &quot;Write to support, with diagnostic&quot; button opens your email app on a message to the support whose body holds, as text: the app version, your phone's model and Android version, the language, a few settings (Dartrak Pro, sign-in, the &quot;Help improve the camera&quot; box), the sync status and the counters of your last five camera games. No name, no account email, no score, no image. <strong>The app sends nothing</strong>: you read this text, edit or delete it, then send the message yourself. The &quot;Report a bug or an idea&quot; button, without a diagnostic, stays open to everyone.</p>
     <h2>9. Your rights (GDPR)</h2>
     <ul>
       <li><strong>Local data</strong>: you control it directly. Uninstalling the app or clearing its data deletes everything it stores on the device.</li>
       <li><strong>Portability</strong>: the app's export (Settings → Data) hands you your games.</li>
-      <li><strong>Account deletion</strong>: in the app (<strong>Settings → Account &amp; sync → Delete my account</strong>) or from the page <a href="https://pixware.app/dartrak/delete-account.en.html">https://pixware.app/dartrak/delete-account.en.html</a>. Your account, profile, friendships and synced games are deleted from the cloud; local data stays on your phone. Games your friends saved in their own account belong to them. Deleting the account neither refunds nor cancels the Dartrak Pro purchase, which is tied to your Google Play account.</li>
+      <li><strong>Account deletion</strong>: in the app (<strong>Settings → Account &amp; sync → Delete my account</strong>) or from the page <a href="https://pixware.app/dartrak/delete-account.en.html">https://pixware.app/dartrak/delete-account.en.html</a>. Your account, profile, friendships and synced games are deleted from the cloud; local data stays on your phone. Games your friends saved in their own account belong to them. Deleting the account neither refunds nor cancels the Dartrak Pro purchase, which is tied to your Google Play account: a subscription is cancelled in Google Play.</li>
       <li><strong>Other rights</strong>: access, rectification, erasure, restriction, objection. To exercise them (including erasing purchase data held by RevenueCat), write to us (§12). You may also lodge a complaint with the French data protection authority, the <strong>CNIL</strong> (<a href="https://www.cnil.fr">www.cnil.fr</a>), or your local authority.</li>
       <li><strong>Legal basis</strong>: performance of the service you ask for (account, sync, purchase), our legal obligations for purchases and, for &quot;Help improve the camera&quot;, your consent, which you withdraw by unticking the box.</li>
     </ul>
@@ -126,7 +142,7 @@
     <ul>
       <li><strong>Local data</strong>: on your device until you delete it.</li>
       <li><strong>Account data and synced games</strong>: while the account exists; deleted when you delete the account. The host's automatic technical backups may keep a copy for a few days; they are erased automatically, 30 days after the deletion at the latest.</li>
-      <li><strong>Camera reading</strong>: until you untick &quot;Help improve the camera&quot; or delete the account.</li>
+      <li><strong>Camera reading</strong>: until you untick &quot;Help improve the camera&quot; or delete the account; the host's automatic technical backups may keep a copy for a few days, as for games.</li>
       <li><strong>Purchases</strong>: kept by Google and RevenueCat as long as needed to manage your purchases and meet their legal obligations, under their own policies.</li>
     </ul>
     <h2>12. Contact and data controller</h2>
@@ -134,7 +150,7 @@
     <p><strong>Data controller:</strong> Pixware Studio (sole proprietorship, France). The publisher's full identity and contact details are in the <a href="../legal/mentions-legales.html">legal notice</a> (in French).</p>
     <h2>13. Changes</h2>
     <p>We will update this policy as the app evolves. Material changes will be flagged by the &quot;Last updated&quot; date and, where relevant, in the app.</p>
-    <p class="foot">Dartrak contains no advertising and no tracking. The game core is free; Dartrak Pro is an optional one-time purchase.</p>
+    <p class="foot">Dartrak contains no advertising and no tracking. The game core is free; Dartrak Pro is optional, for life or yearly.</p>
     </article>
   </main>
   <footer class="site-footer">
