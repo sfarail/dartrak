@@ -1,8 +1,8 @@
-<!-- Version of 2026-12-18 (§13: yearly or lifetime), NOT YET published on pixware.app (the online version is the 2026-10-08 one); lawyer review still to do (L-01 of docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). The French version is canonical. REVIEW POINTS: (1) digital-content sales terms (§13): pre-contract information, yearly subscription with tacit renewal (information before renewal, online cancellation: the text points to Google Play and the "Manage my subscription" button, to be checked), launch price with no struck-through price, express waiver of the right of withdrawal (the Dartrak Pro screen collects it before payment: box unticked by default, button inactive, nothing recorded; the buyer only gets the Google Play receipt: confirmation of the contract on a durable medium, L221-13, to examine), refunds through Google Play, conformity guarantee, consumer mediator to appoint (§18 says the name will be given before sales open); (2) meaning of "lifetime" (the app's availability, §13.3); (3) licence notices (§11): the "Credits & licences" screen lists the JavaScript libraries and their licences, but ships neither the full licence texts (MIT, BSD, Apache-2.0, OFL), nor the NOTICE files of the Apache-2.0 components, nor the list of native Android dependencies (Maven: LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…); (4) camera model licence: Ultralytics AGPL-3.0 lineage and DeepDarts licence to confirm (src/assets/models/ATTRIBUTION.md), risk accepted by the PO on 2026-09-30 pending an opinion. -->
+<!-- Version of 2026-12-21 (hardened without a lawyer: docs/legal/AUTO-REVUE-2026-12-21.md), NOT YET published on pixware.app (the online version is the 2026-12-18 one, §13: yearly or lifetime); no lawyer review: the PO decided on 2026-12-21 to publish without (L-01 of docs/SORTIE-PLAYSTORE-RESTE-A-FAIRE-2026-10-07.md). The French version is canonical. POINTS TO HAVE REVIEWED IF A LAWYER IS EVER AVAILABLE: (1) digital-content sales terms (§13): pre-contract information, yearly subscription with tacit renewal (information before renewal, online cancellation: the text points to Google Play and the "Manage my subscription" button, to be checked), launch price with no struck-through price, express waiver of the right of withdrawal (the Dartrak Pro screen collects it before payment: box unticked by default, button inactive, nothing recorded; the buyer only gets the Google Play receipt: confirmation of the contract on a durable medium, L221-13, to examine), refunds through Google Play, conformity guarantee, commercial 14-day refund (added 2026-12-21 to cover the risk of a waiver held invalid), consumer mediator to appoint (§18 says the name will be given before sales open); (2) meaning of "lifetime" (the app's availability, §13.3); (3) licence notices (§11): the "Credits & licences" screen lists the JavaScript libraries and their licences, but ships neither the full licence texts (MIT, BSD, Apache-2.0, OFL), nor the NOTICE files of the Apache-2.0 components, nor the list of native Android dependencies (Maven: LiteRT / TensorFlow Lite, CameraX, Firebase, ML Kit, Google Play Billing, RevenueCat…); (4) camera model licence: Ultralytics AGPL-3.0 lineage and DeepDarts licence to confirm (src/assets/models/ATTRIBUTION.md), risk accepted by the PO on 2026-09-30 pending an opinion. -->
 
 # Terms of Use, Licence and Terms of Sale — Dartrak
 
-**Last updated: 18 December 2026**
+**Last updated: 21 December 2026**
 
 These terms ("Terms") govern your use of the Dartrak mobile application ("the app",
 "Dartrak") and the purchase of Dartrak Pro. By downloading, installing or using the app,
@@ -28,9 +28,10 @@ The app is published by:
 
 - By using the app, you declare that you have the legal capacity to enter into this
   agreement.
-- The app is intended for a general audience (content rating PEGI 3 / "Everyone"). If you
-  are a minor, you must use it under the responsibility of a parent or guardian, in
-  particular for any purchase.
+- The app is intended for people aged **16 or over**. Its content is rated PEGI 3 /
+  "Everyone": that rating describes the content (no violence, nothing for adults), not the
+  intended audience. If you are under 18, you must use it under the responsibility of a
+  parent or guardian, in particular for any purchase.
 - The account and cloud-sync features (section 6) require you to be at least 15 (the age of
   digital consent in France) or the equivalent age in your country, or the consent of a
   holder of parental authority.
@@ -38,7 +39,8 @@ The app is published by:
 ## 3. Licence to use
 
 Subject to your compliance with these Terms, we grant you a **personal, non-exclusive,
-non-transferable, non-sublicensable and revocable** licence to install and use the app on
+non-transferable, non-sublicensable licence, terminable in the event of serious breach
+(section 17)**, to install and use the app on
 devices you own or control, for personal, non-commercial purposes. This licence does not
 transfer any ownership right in the app to you.
 
@@ -136,11 +138,16 @@ trainings and the support email with a diagnostic attached (what the app puts in
 described in the privacy policy, §8). **Dartrak's game core is and will remain free** and
 does not depend on this purchase.
 
+Dartrak Pro works on the compatible Android phones listed on the app's Google Play page.
+Purchase, its verification and cloud sync need an Internet connection; the game itself
+works offline. Access to Dartrak Pro is verified with Google Play (through RevenueCat); no
+other technical protection measure limits its use on your devices.
+
 ### 13.2 Price and payment
 
 - The price of each option is shown **including all taxes** in the app and on Google Play
   at the time of purchase, in your country's currency. A **launch price** may be offered
-  for a limited time, with its end date: the price that applies is the one shown when you
+  for a limited time: the price that applies is the one shown when you
   pay, and it no longer changes for a lifetime purchase.
 - Payment is processed exclusively by **Google Play**, with the payment method of your
   Google Play account. The sales contract is formed when Google Play confirms your payment.
@@ -160,7 +167,9 @@ does not depend on this purchase.
   cancel it. You can **cancel it at any time, online, at no cost and without giving a
   reason**: from the app ("Manage my subscription") or from Google Play (Payments &
   subscriptions → Subscriptions). Cancelling takes effect **at the end of the period
-  already paid**: Dartrak Pro stays active until that date.
+  already paid**: Dartrak Pro stays active until that date. The date of the next renewal
+  is shown on the Dartrak Pro screen ("renews on …") and in Google Play, which may also
+  warn you before a renewal, under its rules and your settings.
 - **Price change.** A change to the subscription price applies only after Google Play has
   notified you, under its rules; you can cancel before it applies.
 - **End of the subscription.** The Pro features lock again. You **keep** your games, your
@@ -183,8 +192,14 @@ does not depend on this purchase.
   purchase button stays inactive until the box is ticked, and the box unticks itself if you
   change option. Dartrak Pro being provided as soon as the payment is confirmed, you no
   longer have a right of withdrawal for that purchase.
+- **14-day refund, as a commercial gesture.** Without calling the waiver above into
+  question, we refund any purchase of Dartrak Pro (lifetime or yearly) for which you ask us
+  in writing at support@pixware.app within **14 days of the purchase**, without having to
+  give a reason. Include the Google Play order number from your receipt.
 - Google Play sends you the confirmation of your order. It does not replace the legal
-  conformity guarantee (§13.6) or the refunds described in §13.5.
+  conformity guarantee (§13.6) or the refunds described in §13.5. These Terms remain
+  available at any time at https://pixware.app/dartrak/terms-of-service.en.html: please keep
+  a copy (from your browser: Print → Save as PDF).
 
 ### 13.5 Refunds
 
@@ -192,19 +207,51 @@ does not depend on this purchase.
   Play account (https://support.google.com/googleplay).
 - Cancelling a subscription does not, by itself, refund the current period, which is
   already paid, except as the law or Google Play provides.
-- You can also write to support@pixware.app: we review every request, in particular when a
-  technical problem prevents you from using Dartrak Pro.
+- You can also write to support@pixware.app: besides the 14-day refund in §13.4, we review
+  every request, in particular when a technical problem prevents you from using Dartrak
+  Pro. A refund is made to the payment method used for the purchase, through Google Play.
 
 ### 13.6 Legal guarantees
 
-You benefit from the **legal conformity guarantee** for digital content (articles
-L224-25-12 et seq. of the French Consumer Code). Features presented as "in test" are
-assessed in light of that presentation.
+You benefit from the **legal conformity guarantee** for digital content and digital
+services (articles L224-25-12 et seq. of the French Consumer Code), including the updates
+needed to keep it in conformity. If it is not in conformity, you can have Dartrak Pro
+brought into conformity and, failing that, obtain a price reduction or terminate the
+contract, free of charge. Features presented as "in test" are assessed in light of that
+presentation.
+
+### 13.7 Other information about Dartrak Pro
+
+- **Quality of service.** We do not guarantee any minimum availability or response time for
+  the online features (cloud sync, friends, purchase verification): the game core works
+  offline.
+- **Personal data.** The data needed to provide Dartrak Pro, and the data collected on that
+  occasion, are described in the Privacy Policy (§5, §6 and §9).
+- **Security.** In the event of a security incident, threat or vulnerability, we may
+  suspend all or part of an online service (for example sync), invalidate sign-in sessions
+  and publish a corrective update; if personal data is involved, we inform the people
+  concerned and the competent authority as the law requires.
+- **Accessibility.** No product or service is designed specifically for people with
+  disabilities. The app takes Android's font size and reduced-motion settings into account and
+  describes its controls to screen readers. To report an access difficulty, write to
+  support@pixware.app.
+- **Support.** It is provided by email at support@pixware.app; we do not offer telephone
+  support.
 
 ## 14. Availability, updates and changes
 
-We may change, update, suspend or discontinue all or part of the app. We strive to keep it
-working properly but do not guarantee uninterrupted or error-free availability.
+We strive to keep the app working properly but do not guarantee uninterrupted or
+error-free availability (see §13.7).
+
+We may change, update, suspend or discontinue all or part of the app for a valid reason
+(technical, security, legal, or to improve it), at no extra cost to you. When a change to
+Dartrak Pro is significant, we tell you in the app or in Google Play's release notes. If it
+degrades your access to Dartrak Pro or its use by more than a minor amount, you may, within
+**30 days** of the notice (or of the change, if later), end the contract and obtain the
+refund provided by law (pro rata for the remaining period of a subscription), by writing to
+support@pixware.app. This right does not apply if we let you keep the original feature free
+of charge, with no disadvantage to you. Features "in test" may change more freely (§13.3).
+If we stop offering the app, we tell you in advance in the app and on Google Play.
 
 ## 15. Warranties
 
@@ -222,25 +269,35 @@ forbids it.
 
 ## 17. Termination
 
-The licence ends automatically if you breach your obligations under these Terms. You may
-stop using the app, uninstall it and delete your account at any time. The sections meant
-to survive (intellectual property, warranties, liability, governing law) remain in force
-after the licence ends.
+In the event of serious breach of these Terms (for example circumventing payment or the
+security measures), we may terminate your licence, after notifying you except in urgent
+cases or fraud; your legal rights (including the conformity guarantee and the refunds
+provided by law) remain applicable. You may stop using the app, uninstall it and delete
+your account at any time. The sections meant to survive (intellectual property,
+warranties, liability, governing law) remain in force after the licence ends.
 
 ## 18. Governing law, disputes and mediation
 
 - These Terms are governed by **French law**, without prejudice to the mandatory consumer
-  protection provisions of your country of habitual residence in the European Union.
-- In the event of a dispute, please contact us first to seek an amicable solution.
+  protection provisions of your country of habitual residence (European Union, United
+  Kingdom, Switzerland or elsewhere). You may bring proceedings before the competent
+  courts of your place of residence, as the law allows.
+- In the event of a dispute, you can first write to us at support@pixware.app: we strive to
+  reply quickly and to find an amicable solution. This step is not compulsory before going
+  to court.
 - Under the French Consumer Code, you may use a **consumer mediator** free of charge
-  to settle a dispute with us amicably. The mediator's name and contact details will be
-  given on this page before sales of Dartrak Pro open.
+  to settle a dispute with us amicably, after a written complaint that has not received a
+  satisfactory answer. The mediator's name, postal address and website will be given on
+  this page before sales of Dartrak Pro open.
 
 ## 19. Changes to these Terms
 
 We may change these Terms to reflect changes in the app or in the regulations. Material
-changes will be flagged by the date above. The terms of sale applicable to a purchase are
-those in force on the date of that purchase.
+changes are flagged by the date above and, when they concern Dartrak Pro, in the app.
+**They do not apply to purchases already made** (lifetime purchase, current subscription
+period), unless the law requires it or they are more favourable to you; they apply to the
+next renewal of a subscription, which you can cancel beforehand (§13.3). The terms of sale
+applicable to a purchase are those in force on the date of that purchase.
 
 ## 20. Miscellaneous
 
@@ -251,6 +308,6 @@ those in force on the date of that purchase.
 
 ## 21. Contact
 
-For any question about these Terms:
+For any question or complaint about these Terms:
 
 **Email: support@pixware.app**
